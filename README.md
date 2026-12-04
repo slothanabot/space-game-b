@@ -1,8 +1,8 @@
 # Dust of the Titans — Astro-Archaeologist
 
 [![Bounty](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
-[![Rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/rank/slothanabot/space-game-b.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
-[![Reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/reward/slothanabot/space-game-b.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![Rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/slothanabot/space-game-b/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![Reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/slothanabot/space-game-b/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
 
 A space exploration game built for the [make.fun best space exploration game bounty](https://make.fun/bounty/best-space-exploration-game-20261204-1200).
 
